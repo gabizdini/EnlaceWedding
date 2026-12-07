@@ -12,6 +12,7 @@ const navLinks = [
   { path: '/governanca', label: 'Governança' },
   { path: '/gestao-ti', label: 'Gestão de TI' },
   { path: '/cuidados-servicos', label: 'Cuidados com o serviço' },
+  { path: '/lgpd', label: 'LGPD' },
   { path: '/contato', label: 'Contato' },
 ]
 

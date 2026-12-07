@@ -17,7 +17,7 @@ const footerLinks = {
   ],
   informacoes: [
     { path: '/contato', label: 'Contato' },
-    { path: '/', label: 'Privacidade' },
+    { path: '/lgpd', label: 'Privacidade e LGPD' },
     { path: '/', label: 'Termos de uso' },
   ],
 }

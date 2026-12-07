@@ -1,0 +1,147 @@
+.lgpd-roles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.lgpd-role,
+.lgpd-box,
+.lgpd-step {
+  background: var(--white);
+  border: 1px solid rgba(41, 35, 29, 0.08);
+  border-radius: var(--radius-lg);
+}
+
+.lgpd-role {
+  padding: 22px;
+}
+
+.lgpd-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #B85C38;
+  background: rgba(184, 92, 56, 0.1);
+  border-radius: 100px;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+}
+
+.lgpd-role h3,
+.lgpd-step h3,
+.lgpd-box h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.lgpd-role p,
+.lgpd-step p,
+.lgpd-box p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.lgpd-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.lgpd-step {
+  display: flex;
+  gap: 16px;
+  padding: 22px;
+}
+
+.lgpd-step-number {
+  flex-shrink: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #B85C38;
+  line-height: 1.2;
+}
+
+.lgpd-two-cols {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.lgpd-box {
+  padding: 28px;
+}
+
+.lgpd-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.lgpd-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.lgpd-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #B85C38;
+}
+
+.lgpd-list-numbered {
+  counter-reset: passo;
+}
+
+.lgpd-list-numbered li {
+  counter-increment: passo;
+  padding-left: 26px;
+}
+
+.lgpd-list-numbered li::before {
+  content: counter(passo) '.';
+  top: 0;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: #B85C38;
+  font-weight: 700;
+}
+
+.lgpd-box .lgpd-note {
+  background: rgba(184, 92, 56, 0.08);
+  border-left: 3px solid #B85C38;
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.lgpd-link {
+  color: #B85C38;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .lgpd-steps,
+  .lgpd-two-cols {
+    grid-template-columns: 1fr;
+  }
+}

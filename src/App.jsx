@@ -10,6 +10,7 @@ import Sobre from './pages/Sobre/Sobre'
 import Governanca from './pages/Governanca/Governanca'
 import GestaoTI from './pages/GestaoTI/GestaoTI'
 import CuidadosServicos from './pages/CuidadosServicos/CuidadosServicos'
+import Lgpd from './pages/Lgpd/Lgpd'
 import Contato from './pages/Contato/Contato'
 import { LocalProvider } from './context/LocalProvider'
 
@@ -36,6 +37,7 @@ function App() {
               <Route path="/governanca" element={<Governanca />} />
               <Route path="/gestao-ti" element={<GestaoTI />} />
               <Route path="/cuidados-servicos" element={<CuidadosServicos />} />
+              <Route path="/lgpd" element={<Lgpd />} />
               <Route path="/contato" element={<Contato />} />
             </Routes>
           </LocalProvider>
