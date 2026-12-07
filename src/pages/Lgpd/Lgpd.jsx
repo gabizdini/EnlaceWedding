@@ -4,11 +4,11 @@ import CTA from '../../components/CTA/CTA'
 import './Lgpd.css'
 
 const responsaveis = [
-  { papel: 'Controlador', nome: 'Enlace Wedding', desc: 'Define as finalidades e os meios do tratamento dos dados pessoais.' },
-  { papel: 'Encarregada (DPO)', nome: 'Melissa Graciano Ferreira', desc: 'Canal de comunicação entre a empresa, os titulares e a ANPD.' },
-  { papel: 'Equipe de desenvolvimento', desc: 'Implementa e mantém os recursos técnicos de segurança.' },
-  { papel: 'Equipe administrativa', desc: 'Acompanha os procedimentos internos e orienta os colaboradores.' },
-  { papel: 'Operadores', desc: 'Prestadores contratados que tratam dados em nome da empresa, seguindo suas instruções.' },
+  { papel: 'Controlador', nome: 'Laurene', cargo: 'Diretora/CEO', desc: 'Representa a Enlace Wedding e define as finalidades e os meios do tratamento dos dados pessoais.' },
+  { papel: 'Encarregada (DPO)', nome: 'Melissa Graciano Ferreira', cargo: 'Qualidade (QA) e Suporte', desc: 'Canal de comunicação entre a empresa, os titulares e a ANPD.' },
+  { papel: 'Desenvolvimento', nome: 'Gabrieli', cargo: 'Desenvolvedora + UX/UI', desc: 'Implementa e mantém os recursos técnicos de segurança.' },
+  { papel: 'Administrativo', nome: 'Joice', cargo: 'Gerente de Projetos', desc: 'Acompanha os procedimentos internos e garante que os colaboradores sigam as orientações.' },
+  { papel: 'Operadores', nome: 'Prestadores contratados', desc: 'Tratam dados em nome da empresa, seguindo suas instruções.' },
 ]
 
 const etapas = [
@@ -90,7 +90,8 @@ function Lgpd() {
             {responsaveis.map((r) => (
               <article key={r.papel} className="lgpd-role">
                 <span className="lgpd-tag">{r.papel}</span>
-                {r.nome && <h3>{r.nome}</h3>}
+                <h3>{r.nome}</h3>
+                {r.cargo && <p className="lgpd-role-cargo">{r.cargo}</p>}
                 <p>{r.desc}</p>
               </article>
             ))}

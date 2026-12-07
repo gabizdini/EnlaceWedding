@@ -46,6 +46,13 @@
   line-height: 1.6;
 }
 
+.lgpd-role .lgpd-role-cargo {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #B85C38;
+  margin: -4px 0 8px;
+}
+
 .lgpd-steps {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
